@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = "I saw your message, typed a reply so good that my phone autocorrected it into a grocery list and I panicked and bought eggs instead."
+TEXT = "I left you on read because I opened your text during a sneeze, my face unlocked my phone, and my nose has been typing a reply it refuses to send."
 
 
 def main() -> None:
